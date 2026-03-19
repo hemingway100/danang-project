@@ -1,0 +1,111 @@
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+@layer base {
+  :root {
+    --background: #F7F5F2;
+    --foreground: #1C1917;
+    --card: #FFFFFF;
+    --card-foreground: #1C1917;
+    --popover: #FFFFFF;
+    --popover-foreground: #1C1917;
+    --primary: #FF6B35;
+    --primary-foreground: #FFFFFF;
+    --secondary: #1A936F;
+    --secondary-foreground: #FFFFFF;
+    --muted: #F5F4F1;
+    --muted-foreground: #6B6760;
+    --accent: #F5F4F1;
+    --accent-foreground: #1C1917;
+    --destructive: #E53E3E;
+    --border: #E7E5E0;
+    --input: #E7E5E0;
+    --ring: rgba(255,107,53,0.2);
+    --radius: 0.5rem;
+    --chart-1: #FF6B35;
+    --chart-2: #1A936F;
+    --chart-3: #E53E3E;
+    --chart-4: #38A169;
+    --chart-5: #A8A49D;
+  }
+  .dark {
+    --background: #1C1917;
+    --foreground: #F7F5F2;
+    --card: #292524;
+    --card-foreground: #F7F5F2;
+    --popover: #292524;
+    --popover-foreground: #F7F5F2;
+    --primary: #FF6B35;
+    --primary-foreground: #FFFFFF;
+    --secondary: #1A936F;
+    --secondary-foreground: #FFFFFF;
+    --muted: #292524;
+    --muted-foreground: #A8A49D;
+    --accent: #292524;
+    --accent-foreground: #F7F5F2;
+    --destructive: #E53E3E;
+    --border: #3D3835;
+    --input: #3D3835;
+    --ring: rgba(255,107,53,0.3);
+  }
+  * {
+    border-color: var(--border);
+  }
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: 'Pretendard', system-ui, sans-serif;
+  }
+  .dark .bg-white {
+    background-color: var(--card) !important;
+  }
+  .dark .text-dark {
+    color: var(--foreground) !important;
+  }
+  .dark .bg-gray-100 {
+    background-color: #292524 !important;
+  }
+  .dark .bg-gray-50 {
+    background-color: #1C1917 !important;
+  }
+  .dark .border-gray-200 {
+    border-color: var(--border) !important;
+  }
+  .dark .border-gray-100 {
+    border-color: #3D3835 !important;
+  }
+  .dark .text-gray-600 {
+    color: #A8A49D !important;
+  }
+  .dark .text-gray-400 {
+    color: #78716C !important;
+  }
+  .dark .hover\:bg-gray-100:hover {
+    background-color: #3D3835 !important;
+  }
+  .dark header {
+    background-color: rgba(28,25,23,0.92) !important;
+  }
+  .dark .divide-gray-200 > :not([hidden]) ~ :not([hidden]) {
+    border-color: #3D3835 !important;
+  }
+  .dark .divide-gray-100 > :not([hidden]) ~ :not([hidden]) {
+    border-color: #3D3835 !important;
+  }
+}

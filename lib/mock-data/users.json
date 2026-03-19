@@ -1,0 +1,12 @@
+[
+  { "id": "user-001", "nickname": "다낭김철수", "email": "kim@example.com", "avatar": null, "region": "미케해변", "zaloId": "0901234567", "messengerUrl": "m.me/kimcs", "joinedAt": "2025-01-10T00:00:00Z", "status": "active", "postCount": 5 },
+  { "id": "user-002", "nickname": "SarahDN", "email": "sarah@example.com", "avatar": null, "region": "한강변", "zaloId": "0912345678", "messengerUrl": "m.me/sarahdn", "joinedAt": "2025-01-15T00:00:00Z", "status": "active", "postCount": 8 },
+  { "id": "user-003", "nickname": "Minh_Trader", "email": "minh@example.com", "avatar": null, "region": "다낭 시내", "zaloId": "0923456789", "messengerUrl": "m.me/minhtrader", "joinedAt": "2025-02-01T00:00:00Z", "status": "active", "postCount": 12 },
+  { "id": "user-004", "nickname": "한인맘", "email": "hanmom@example.com", "avatar": null, "region": "미케해변", "zaloId": "0934567890", "messengerUrl": "m.me/hanmom", "joinedAt": "2025-02-05T00:00:00Z", "status": "active", "postCount": 3 },
+  { "id": "user-005", "nickname": "BeachLife", "email": "beach@example.com", "avatar": null, "region": "미케해변", "zaloId": "0945678901", "messengerUrl": "m.me/beachlife", "joinedAt": "2025-02-10T00:00:00Z", "status": "active", "postCount": 6 },
+  { "id": "user-006", "nickname": "DaNangFoodie", "email": "foodie@example.com", "avatar": null, "region": "다낭 시내", "zaloId": "0956789012", "messengerUrl": "m.me/dnfoodie", "joinedAt": "2025-02-15T00:00:00Z", "status": "active", "postCount": 4 },
+  { "id": "user-007", "nickname": "호이안러버", "email": "hoian@example.com", "avatar": null, "region": "호이안", "zaloId": "0967890123", "messengerUrl": "m.me/hoianlover", "joinedAt": "2025-02-20T00:00:00Z", "status": "active", "postCount": 7 },
+  { "id": "user-008", "nickname": "TechNomad", "email": "tech@example.com", "avatar": null, "region": "한강변", "zaloId": "0978901234", "messengerUrl": "m.me/technomad", "joinedAt": "2025-03-01T00:00:00Z", "status": "active", "postCount": 9 },
+  { "id": "user-009", "nickname": "VietKorean", "email": "vk@example.com", "avatar": null, "region": "다낭 외곽", "zaloId": "0989012345", "messengerUrl": "m.me/vietkorean", "joinedAt": "2025-03-05T00:00:00Z", "status": "suspended", "postCount": 2 },
+  { "id": "user-010", "nickname": "다낭이모", "email": "imo@example.com", "avatar": null, "region": "다낭 시내", "zaloId": "0990123456", "messengerUrl": "m.me/dnimo", "joinedAt": "2025-03-10T00:00:00Z", "status": "active", "postCount": 1 }
+]

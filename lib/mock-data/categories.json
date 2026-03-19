@@ -1,0 +1,12 @@
+[
+  { "id": "cat-01", "name": { "ko": "전자기기", "vi": "Điện tử", "en": "Electronics" }, "icon": "📱", "order": 1 },
+  { "id": "cat-02", "name": { "ko": "가구/인테리어", "vi": "Nội thất", "en": "Furniture" }, "icon": "🛋️", "order": 2 },
+  { "id": "cat-03", "name": { "ko": "의류/잡화", "vi": "Thời trang", "en": "Clothing" }, "icon": "👗", "order": 3 },
+  { "id": "cat-04", "name": { "ko": "도서/문구", "vi": "Sách", "en": "Books" }, "icon": "📚", "order": 4 },
+  { "id": "cat-05", "name": { "ko": "스포츠/레저", "vi": "Thể thao", "en": "Sports" }, "icon": "🏄", "order": 5 },
+  { "id": "cat-06", "name": { "ko": "식품", "vi": "Thực phẩm", "en": "Food" }, "icon": "🥭", "order": 6 },
+  { "id": "cat-07", "name": { "ko": "생활용품", "vi": "Đồ gia dụng", "en": "Household" }, "icon": "🏠", "order": 7 },
+  { "id": "cat-08", "name": { "ko": "자동차", "vi": "Xe cộ", "en": "Vehicles" }, "icon": "🚗", "order": 8 },
+  { "id": "cat-09", "name": { "ko": "반려동물", "vi": "Thú cưng", "en": "Pets" }, "icon": "🐾", "order": 9 },
+  { "id": "cat-10", "name": { "ko": "기타", "vi": "Khác", "en": "Other" }, "icon": "📦", "order": 10 }
+]
